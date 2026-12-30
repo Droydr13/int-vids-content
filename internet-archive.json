@@ -2607,5 +2607,23 @@
     "titulo": "La reliquia",
     "peso": null,
     "agregado": "2026-10-12T19:02:39.313Z"
+  },
+  {
+    "imdbId": "tt13918446",
+    "tipo": "series",
+    "temporada": 1,
+    "episodio": 1,
+    "url": "https://vids.st/storage/uploads/video224523/Harry-Potter-Serie-1-01.mp4",
+    "idioma": "Latino",
+    "idiomaDetalle": [],
+    "calidad": "1080p",
+    "tags": [
+      "H264",
+      "WEBRIP"
+    ],
+    "plataforma": null,
+    "titulo": "Harry Potter",
+    "peso": null,
+    "agregado": "2026-12-30T16:30:56.947Z"
   }
 ]
